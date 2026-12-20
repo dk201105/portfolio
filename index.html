@@ -101,7 +101,6 @@
   .card .box{background:var(--card);border-radius:24px;height:var(--cards-h);display:grid;place-items:center;transition:transform .2s, box-shadow .2s}
   .card .box svg{width:46%;height:auto}
   a.card:hover .box,a.card:focus-visible .box{transform:translateY(-6px);box-shadow:0 10px 0 #fff3}
-  .card.is-soon{cursor:default}
   a:focus-visible{outline:2px solid var(--prompt);outline-offset:4px}
   .work.writing .label{font-weight:300;font-style:normal}
 
@@ -169,9 +168,6 @@
     .linkbar a{letter-spacing:.3em}
     .sign{text-align:left}
   }
-  .card.is-soon .box{position:relative}
-  .card.is-soon .box img{height:66%;align-self:start;margin-top:5%}
-  .card.is-soon .box::after{content:'coming soon';position:absolute;left:0;right:0;bottom:8px;text-align:center;color:#000;font-family:var(--body);font-style:italic;font-size:.75rem;letter-spacing:.08em}
 
   /* phones: collages wrap around the heading so the stickers stay readable */
   @media (max-width:760px){
@@ -259,12 +255,12 @@
       <h2 class="display"><span class="h-a" style="left:28.11%;top:37.83%">[design]</span><em class="h-b" style="left:37.26%;top:53.26%">UI/UX &amp; Branding</em></h2>
     </div>
     <div class="cards">
-      <div class="card reveal is-soon" title="Coming soon"><span class="label">[branding]</span>
-        <div class="box"><img src="images/icons/branding.svg" alt=""></div></div>
-      <div class="card reveal is-soon" title="Coming soon"><span class="label">[ui/ux]</span>
-        <div class="box"><img src="images/icons/ui-ux.svg" alt=""></div></div>
-      <div class="card reveal is-soon" title="Coming soon"><span class="label">[graphic]</span>
-        <div class="box"><img src="images/icons/graphic.svg" alt=""></div></div>
+      <a class="card reveal" href="design.html#branding"><span class="label">[branding]</span>
+        <div class="box"><img src="images/icons/branding.svg" alt=""></div></a>
+      <a class="card reveal" href="design.html#ui-ux"><span class="label">[ui/ux]</span>
+        <div class="box"><img src="images/icons/ui-ux.svg" alt=""></div></a>
+      <a class="card reveal" href="design.html#graphic"><span class="label">[graphic]</span>
+        <div class="box"><img src="images/icons/graphic.svg" alt=""></div></a>
     </div>
   </div>
 </section>

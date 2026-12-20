@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design · Divya's Portfolio</title>
+<meta name="description" content="Divya Prakash: branding, UI/UX and graphic design work.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="images/star.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;1,700&family=Space+Mono:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#fafafa;
+    --grid-light:#c4dae6;
+    --ink:#000;
+    --card:#b5cdd8;
+    --prompt:#38b6ff;
+    --head:'Barlow Condensed', 'Arial Narrow', sans-serif;
+    --body:'Space Mono', 'Courier New', monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.5}
+  a{color:inherit}
+  a:focus-visible{outline:2px solid var(--prompt);outline-offset:4px}
+  img{max-width:100%;display:block}
+
+  .paper{
+    background-color:var(--paper);
+    background-image:
+      linear-gradient(var(--grid-light) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-light) 1px, transparent 1px);
+    background-size:28px 28px;
+  }
+  .dark{
+    color:#fff;
+    background-color:#000;
+    background-image:
+      linear-gradient(#2a2a2a 1px, transparent 1px),
+      linear-gradient(90deg, #2a2a2a 1px, transparent 1px);
+    background-size:34px 34px;
+  }
+
+  .wrap{max-width:1200px;width:100%;margin:0 auto;padding:0 clamp(20px,5vw,72px)}
+  .display{font-family:var(--head);font-weight:300;letter-spacing:-.03em;line-height:1}
+  .display em{font-weight:700;font-style:italic}
+
+  header{padding:32px 0 56px}
+  .back{display:inline-block;text-decoration:none;font-style:italic;text-transform:uppercase;letter-spacing:.2em;font-size:.9rem;margin-bottom:48px}
+  .back:hover{color:var(--prompt)}
+  h1{font-size:clamp(3rem,9vw,6.5rem)}
+  h1 span{display:block}
+  nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:32px}
+  nav a{text-decoration:none;font-style:italic;text-transform:uppercase;letter-spacing:.3em;font-size:.95rem}
+  nav a:hover{color:var(--prompt)}
+
+  section{padding:clamp(56px,8vw,96px) 0;min-height:70svh}
+  h2{font-size:clamp(2.6rem,6vw,4.5rem);margin-bottom:32px}
+  .soon{background:var(--card);color:#000;border-radius:24px;padding:48px 24px;display:flex;flex-direction:column;align-items:center;gap:20px;font-style:italic;letter-spacing:.08em}
+  .soon img{width:140px;height:140px}
+</style>
+</head>
+<body>
+
+<header class="dark">
+  <div class="wrap">
+    <a class="back" href="index.html#design">← back</a>
+    <h1 class="display"><span>[design]</span><em>UI/UX &amp; Branding</em></h1>
+    <nav aria-label="Design work">
+      <ul>
+        <li><a href="#branding">[branding]</a></li>
+        <li><a href="#ui-ux">[ui/ux]</a></li>
+        <li><a href="#graphic">[graphic]</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="paper" id="branding">
+    <div class="wrap">
+      <h2 class="display">[branding]</h2>
+      <div class="soon"><img src="images/icons/branding.svg" alt=""><p>work coming soon</p></div>
+    </div>
+  </section>
+
+  <section class="dark" id="ui-ux">
+    <div class="wrap">
+      <h2 class="display">[ui/ux]</h2>
+      <div class="soon"><img src="images/icons/ui-ux.svg" alt=""><p>work coming soon</p></div>
+    </div>
+  </section>
+
+  <section class="paper" id="graphic">
+    <div class="wrap">
+      <h2 class="display">[graphic]</h2>
+      <div class="soon"><img src="images/icons/graphic.svg" alt=""><p>work coming soon</p></div>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>
