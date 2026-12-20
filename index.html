@@ -169,6 +169,23 @@
     .linkbar a{letter-spacing:.3em}
     .sign{text-align:left}
   }
+  .card.is-soon .box{position:relative}
+  .card.is-soon .box img{height:66%;align-self:start;margin-top:5%}
+  .card.is-soon .box::after{content:'coming soon';position:absolute;left:0;right:0;bottom:8px;text-align:center;color:#000;font-family:var(--body);font-style:italic;font-size:.75rem;letter-spacing:.08em}
+
+  /* phones: collages wrap around the heading so the stickers stay readable */
+  @media (max-width:760px){
+    section{padding-top:48px;padding-bottom:48px}
+    .hero{padding:0}
+    .hero h1{font-size:12vw}
+    .linkbar a{letter-spacing:.15em}
+    .stage{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 1%;aspect-ratio:auto;padding:0 8px;margin-bottom:24px}
+    .stage .stk{position:static;width:13.2% !important;height:58px !important}
+    .stage .stk:nth-of-type(n+8){order:2}
+    #design .stage .stk:nth-of-type(n+7){order:2}
+    .stage h2{position:static;order:1;width:100%;font-size:10vw;text-align:center;padding:8px 0}
+    .stage h2 span,.stage h2 em{position:static;white-space:normal}
+  }
 </style>
 </head>
 <body>
